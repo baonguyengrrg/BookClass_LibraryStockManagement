@@ -13,8 +13,7 @@ int main() {
     cout << " Display All Books \n";
     b1.display();
     b2.display();
-    b3.display();
-    cout<<"\n";
+    b3.display(); 
     
     cout << " Sell from b2 \n";
     b2.sell(2);
